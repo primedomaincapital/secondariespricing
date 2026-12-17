@@ -36,9 +36,12 @@
     <loc>https://secondariespricing.com/insights/article7</loc>
     <lastmod>2026-11-19</lastmod>
   </url>
-<url>
-<loc>https://secondariespricing.com/insights/article8</loc>
-<lastmod>2026-11-19</lastmod>
-</url>
-
+  <url>
+    <loc>https://secondariespricing.com/insights/article8</loc>
+    <lastmod>2026-11-19</lastmod>
+  </url>
+  <url>
+    <loc>https://secondariespricing.com/tools/secondaries-calculator</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
 </urlset>
