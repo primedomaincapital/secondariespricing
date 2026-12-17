@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<link rel="canonical" href="https://secondariespricing.com/tools/secondaries-calculator">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Secondaries Pricing Calculator — What Is a Secondary Stake Worth? | SecondariesPricing.com</title>
+<meta name="description" content="Estimate a private equity secondary price from NAV, strategy pricing as a percentage of NAV, and unfunded commitments, using published H1 2026 LP-led pricing levels.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Secondaries Pricing Calculator — What Is a Secondary Stake Worth?">
+<meta property="og:description" content="Enter a stake's NAV and its strategy pricing level, and the implied purchase price, discount to NAV, and total exposure update live.">
+<meta property="og:image" content="https://secondariespricing.com/images/photo2.jpg">
+<meta property="og:url" content="https://secondariespricing.com/tools/secondaries-calculator">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Secondaries Pricing Calculator — What Is a Secondary Stake Worth?","description":"Estimate a private equity secondary price from NAV, strategy pricing as a percentage of NAV, and unfunded commitments.","author":{"@type":"Organization","name":"Prime Domain Capital"},"publisher":{"@type":"Organization","name":"Prime Domain Capital"},"datePublished":"2026-12-17","mainEntityOfPage":{"@type":"WebPage","@id":"https://secondariespricing.com/tools/secondaries-calculator"}}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#0a120e;--pine:#101b14;--champ:#d8b76a;--champ-dim:#93763f;--cream:#f0ebdf;--cream-dim:#a8a192;--line:rgba(216,183,106,.2)}
+*{margin:0;padding:0;box-sizing:border-box}body{background:var(--forest);color:var(--cream);font-family:'Inter',sans-serif;font-weight:300;line-height:1.7;overflow-x:hidden}
+nav.top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:20px clamp(20px,4vw,52px);border-bottom:1px solid var(--line)}
+.brand{font-family:'Marcellus',serif;font-size:15px;letter-spacing:.24em;color:var(--champ);text-transform:uppercase;text-decoration:none}
+.price-tag{font-size:12px;letter-spacing:.16em;color:var(--cream-dim);text-transform:uppercase}.price-tag b{color:var(--champ)}
+main{max-width:980px;margin:auto;padding:clamp(48px,8vw,96px) clamp(20px,4vw,52px) 80px}
+.eyebrow{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--champ);margin-bottom:22px}
+h1{font-family:'Marcellus',serif;font-weight:400;font-size:clamp(40px,6vw,72px);line-height:1.08;overflow-wrap:break-word}h1 em{font-style:italic;color:var(--champ)}
+.lede{margin-top:24px;max-width:62ch;font-size:19px;color:var(--cream-dim)}
+.card{background:var(--pine);border:1px solid var(--line);border-top:3px solid var(--champ);padding:clamp(22px,4vw,40px);margin-top:44px}
+label{display:block;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--champ);margin:20px 0 8px}
+input,select{width:100%;padding:14px;font-size:18px;border:1px solid var(--line);background:var(--forest);color:var(--cream);border-radius:0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:0 22px}@media(max-width:640px){.grid{grid-template-columns:1fr}}
+.out{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:32px}@media(max-width:760px){.out{grid-template-columns:1fr}}
+.box{border:1px solid var(--line);padding:20px}.box small{display:block;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--champ-dim)}
+.box strong{display:block;font-family:'Marcellus',serif;font-weight:400;font-size:clamp(24px,3vw,32px);margin-top:8px;color:var(--cream);overflow-wrap:break-word}
+.note{color:var(--cream-dim);line-height:1.65;font-size:15px;margin-top:22px}.note a{color:var(--champ)}
+.summary{font-size:18px;color:var(--cream);margin-top:28px}
+.foot{border-top:1px solid var(--line);padding:34px clamp(20px,4vw,52px);display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;color:var(--cream-dim);font-size:14px}
+.foot a{color:var(--champ);text-decoration:none}
+</style></head><body>
+<nav class="top"><a class="brand" href="/">SecondariesPricing.com</a><span class="price-tag">For sale · <b>$19,888</b> Buy Now</span></nav>
+<main>
+<p class="eyebrow">Tools · Secondaries Pricing</p>
+<h1>What is a secondary stake <em>worth?</em></h1>
+<p class="lede">Secondary prices are quoted as a percentage of net asset value. Enter a stake's NAV and the pricing level for its strategy, and the implied purchase price follows.</p>
+<section class="card" aria-label="Secondaries pricing calculator">
+<div class="grid">
+<div><label for="nav">Net asset value ($)</label><input id="nav" type="number" min="0" step="100000" value="10000000"></div>
+<div><label for="strategy">Strategy pricing, H1 2026</label><select id="strategy">
+<option value="87">All strategies — 87% of NAV</option>
+<option value="91" selected>Buyout — 91% of NAV</option>
+<option value="91">Infrastructure — 91% of NAV</option>
+<option value="89">Credit — 89% of NAV</option>
+<option value="79">Venture — 79% of NAV</option>
+<option value="68">Real estate — 68% of NAV</option>
+<option value="custom">Custom percentage</option></select></div>
+<div><label for="pct">Price (% of NAV)</label><input id="pct" type="number" min="0" max="150" step="0.1" value="91"></div>
+<div><label for="unfunded">Unfunded commitment assumed ($)</label><input id="unfunded" type="number" min="0" step="100000" value="2500000"></div>
+</div>
+<div class="out">
+<div class="box"><small>Implied purchase price</small><strong id="price">—</strong></div>
+<div class="box"><small>Discount to NAV</small><strong id="discount">—</strong></div>
+<div class="box"><small>Total exposure assumed</small><strong id="exposure">—</strong></div>
+</div>
+<p class="summary" id="summary"></p>
+<p class="note">Strategy percentages are the H1 2026 average LP-led pricing levels published on this site's <a href="/market-data">market data page</a>, sourced there to Jefferies' July 2026 Global Secondary Market Review. They are market averages, not a valuation of any particular fund: actual pricing varies by fund quality, vintage, and structure. Total exposure adds the unfunded commitment a buyer would typically assume to the purchase price. For information only, not investment advice.</p>
+<p class="note">Cite this page: Prime Domain Capital, “Secondaries Pricing Calculator,” SecondariesPricing.com. https://secondariespricing.com/tools/secondaries-calculator</p>
+</section></main>
+<footer class="foot"><span>© 2026 Prime Domain Capital. Private holder selling its own domain assets.</span><span><a href="/">SecondariesPricing.com</a> · <a href="/market-data">Market data</a> · <a href="mailto:info@primedomaincapital.com">Contact</a></span></footer>
+<script>
+const $=id=>document.getElementById(id), fmt=n=>n.toLocaleString('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0});
+function calc(){
+  const nav=Math.max(0,+$('nav').value||0), pct=Math.max(0,+$('pct').value||0), unf=Math.max(0,+$('unfunded').value||0);
+  const price=nav*pct/100, disc=nav-price;
+  $('price').textContent=fmt(price);
+  $('discount').textContent=fmt(disc)+' ('+(100-pct).toFixed(1)+'%)';
+  $('exposure').textContent=fmt(price+unf);
+  $('summary').textContent='At '+pct.toFixed(1)+'% of NAV, a '+fmt(nav)+' stake prices at '+fmt(price)+', a '+fmt(disc)+' discount to reported NAV'+(unf?(', with '+fmt(unf)+' of unfunded commitments assumed on top.') : '.');
+}
+$('strategy').addEventListener('change',e=>{if(e.target.value!=='custom'){$('pct').value=e.target.value;}calc();});
+['nav','pct','unfunded'].forEach(id=>$(id).addEventListener('input',calc));
+calc();
+</script>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1407571ec8bc45c3a082c91096558135"}'></script>
+</body></html>
